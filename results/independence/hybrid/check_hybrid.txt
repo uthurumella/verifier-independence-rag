@@ -1,0 +1,1 @@
+hybrid recount: 8 comparisons, mismatches 0 []; accept flag vs p_yes>0.5 disagreements: 0; evidence rows 17372, verdicts 34744
