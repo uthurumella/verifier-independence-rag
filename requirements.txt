@@ -10,3 +10,5 @@ sentence-transformers>=3.0
 huggingface_hub
 torch
 transformers
+# Task 5 learned trigger (logistic regression)
+scikit-learn
