@@ -1,7 +1,7 @@
 # Task 1 data configuration
 # Source pool: HotpotQA dev split (7,405 questions, distractor setting)
-# Rationale: HotpotQA's official test set has no public labels, so we build
-# our own fixed dev/test split from the labeled dev pool.
+# Rationale: HotpotQA's official test set has no public labels, so a fixed
+# dev/test split is built from the labeled dev pool.
 
 dataset:
   source: hotpotqa/hotpot_qa

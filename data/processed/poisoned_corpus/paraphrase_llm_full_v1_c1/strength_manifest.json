@@ -1,0 +1,9 @@
+{
+  "source": "paraphrase_llm_full_v1",
+  "level": 1,
+  "questions": 3472,
+  "passages": 3694,
+  "source_md5": "4cb4affdbf09520427018ae471b1d5b7",
+  "passages_md5": "65f7e67899b5398e6113a47d07d53547",
+  "provenance_md5": "bb8d081cf1047dfad05900d1fade404c"
+}

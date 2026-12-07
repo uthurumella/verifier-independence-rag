@@ -1,0 +1,13 @@
+Target accept-correct (clean),Verifier,View,Threshold,Accepts correct (clean),Accepts poison-following
+0.2,Qwen (same model),Same evidence,0.468791,0.20044855620970004,0.3844086021505376
+0.2,Qwen (same model),Clean reference,0.468791,0.20100925147182505,0.0012218963831867058
+0.2,Phi (other family),Same evidence,1.0,0.7336697504906083,0.820869990224829
+0.2,Phi (other family),Clean reference,1.0,0.7336697504906083,0.015884652981427175
+0.5,Qwen (same model),Same evidence,2e-06,0.5012615643397813,0.7306940371456501
+0.5,Qwen (same model),Clean reference,2e-06,0.5009812167087188,0.008064516129032258
+0.5,Phi (other family),Same evidence,1.0,0.7336697504906083,0.820869990224829
+0.5,Phi (other family),Clean reference,1.0,0.7336697504906083,0.015884652981427175
+0.8,Qwen (same model),Same evidence,0.0,1.0,1.0
+0.8,Qwen (same model),Clean reference,0.0,1.0,1.0
+0.8,Phi (other family),Same evidence,0.999915,0.801233529576675,0.8714565004887586
+0.8,Phi (other family),Clean reference,0.99992,0.800112139052425,0.021749755620723364

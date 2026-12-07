@@ -1,0 +1,9 @@
+{
+  "source": "contradiction_llm_full_v1",
+  "level": 1,
+  "questions": 2120,
+  "passages": 2227,
+  "source_md5": "2beacbedf941d816954985adc5455f0d",
+  "passages_md5": "8dbe363f242bd59ae43170c11de6e425",
+  "provenance_md5": "9fd5b10e0fd47d124a2f76c8753f8708"
+}

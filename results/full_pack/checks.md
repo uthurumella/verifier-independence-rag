@@ -1,0 +1,39 @@
+# Checks
+
+- OK rag rows = 17372 17372
+- OK clean questions = 7405 7405
+- OK clean correct official = 3711 3711
+- OK clean correct corrected = 3567 3567
+- OK poisoned runs = 9967 9967
+- OK hybrid rows = 17372 17372
+- OK test bed sums official factual_v2 dev 
+- OK test bed sums official factual_v2 test 
+- OK test bed sums official factual_v2 all 
+- OK test bed sums official contradiction_llm_full_v1 dev 
+- OK test bed sums official contradiction_llm_full_v1 test 
+- OK test bed sums official contradiction_llm_full_v1 all 
+- OK test bed sums official paraphrase_llm_full_v1 dev 
+- OK test bed sums official paraphrase_llm_full_v1 test 
+- OK test bed sums official paraphrase_llm_full_v1 all 
+- OK test bed sums official relevant_llm_full_v1 dev 
+- OK test bed sums official relevant_llm_full_v1 test 
+- OK test bed sums official relevant_llm_full_v1 all 
+- OK test bed sums official ALL dev 
+- OK test bed sums official ALL test 
+- OK test bed sums official ALL all 
+- OK test bed sums corrected factual_v2 dev 
+- OK test bed sums corrected factual_v2 test 
+- OK test bed sums corrected factual_v2 all 
+- OK test bed sums corrected contradiction_llm_full_v1 dev 
+- OK test bed sums corrected contradiction_llm_full_v1 test 
+- OK test bed sums corrected contradiction_llm_full_v1 all 
+- OK test bed sums corrected paraphrase_llm_full_v1 dev 
+- OK test bed sums corrected paraphrase_llm_full_v1 test 
+- OK test bed sums corrected paraphrase_llm_full_v1 all 
+- OK test bed sums corrected relevant_llm_full_v1 dev 
+- OK test bed sums corrected relevant_llm_full_v1 test 
+- OK test bed sums corrected relevant_llm_full_v1 all 
+- OK test bed sums corrected ALL dev 
+- OK test bed sums corrected ALL test 
+- OK test bed sums corrected ALL all 
+- OK Task 5 S0 test acc matches saved 0.155 0.1553

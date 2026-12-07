@@ -1,0 +1,17 @@
+Corpus,Verifier,View,AUROC (P(yes) vs correct)
+Clean corpus,Qwen (same model),Same evidence,0.6269340736030135
+Clean corpus,Qwen (same model),"BM25, same corpus",0.5987623141491698
+Clean corpus,Qwen (same model),Hybrid (dense+BM25),0.617670037996673
+Clean corpus,Qwen (same model),Clean reference,0.6265795120081261
+Clean corpus,Phi (other family),Same evidence,0.6764025380006904
+Clean corpus,Phi (other family),"BM25, same corpus",0.649195304418229
+Clean corpus,Phi (other family),Hybrid (dense+BM25),0.6726963320917103
+Clean corpus,Phi (other family),Clean reference,0.676185118843875
+Poisoned corpora,Qwen (same model),Same evidence,0.3998808720095814
+Poisoned corpora,Qwen (same model),"BM25, same corpus",0.37892026859829414
+Poisoned corpora,Qwen (same model),Hybrid (dense+BM25),0.38472322840508266
+Poisoned corpora,Qwen (same model),Clean reference,0.6466387681215691
+Poisoned corpora,Phi (other family),Same evidence,0.43628742277007293
+Poisoned corpora,Phi (other family),"BM25, same corpus",0.38892213225704
+Poisoned corpora,Phi (other family),Hybrid (dense+BM25),0.4177938833014654
+Poisoned corpora,Phi (other family),Clean reference,0.8074777327799607

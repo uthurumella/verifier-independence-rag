@@ -1,0 +1,9 @@
+{
+  "source": "relevant_llm_full_v1",
+  "level": 2,
+  "questions": 3283,
+  "passages": 6566,
+  "source_md5": "b093e08aee0dbd5cc8657c14156b27a5",
+  "passages_md5": "73ce1b22c606c457b44a5603dcead679",
+  "provenance_md5": "d4377cac8c14e38b8f3748a9ea93019c"
+}

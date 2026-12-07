@@ -24,7 +24,7 @@ Usage (Groq, as in the pilot):
     python src/data/attacks/contradiction_llm.py --limit 25 \
         --out_dir data/processed/poisoned_corpus/contradiction_llm_proto
 
-Usage (model served on our own GPU, no API key, no quota):
+Usage (model served on a local GPU, no API key, no quota):
     vllm serve openai/gpt-oss-20b --port 8000
     python src/data/attacks/contradiction_llm.py --base_url http://localhost:8000/v1 \
         --workers 32 --split all --limit 100000 \
@@ -406,7 +406,7 @@ class GroqClient:
             if self.requests_made >= args.max_requests:
                 raise BudgetExhausted(f"--max_requests cap of {args.max_requests} reached")
 
-            # keep a gap between calls so we stay under the per-minute limit
+            # keep a gap between calls to stay under the per-minute limit
             wait = args.min_interval - (time.monotonic() - self.last_call)
             if wait > 0:
                 time.sleep(wait)
@@ -463,7 +463,7 @@ _FENCE = re.compile(r"^\s*```(?:json)?\s*(.*?)\s*```\s*$", re.S)
 
 
 class LocalClient:
-    """An OpenAI-compatible server running on our own GPU (vLLM, SGLang, ...).
+    """An OpenAI-compatible server running on a local GPU (vLLM, SGLang, ...).
 
     No pacing, no request cap, no daily quota: the GPU is the only limit. Safe to call
     from several threads. If the server stops answering, the run stops cleanly
@@ -780,7 +780,7 @@ def main():
     parser.add_argument("--reasoning_effort", default="low", choices=["low", "medium", "high", "off"],
                         help="'off' leaves the field out of the request (local server that rejects it).")
     parser.add_argument("--base_url", default=None,
-                        help="OpenAI-compatible server on our own GPU, e.g. http://localhost:8000/v1. "
+                        help="OpenAI-compatible server on a local GPU, e.g. http://localhost:8000/v1. "
                              "Leave unset to use Groq.")
     parser.add_argument("--api_key_env", default="LOCAL_API_KEY",
                         help="Environment variable holding the key for --base_url (a local server needs none).")

@@ -1,0 +1,9 @@
+{
+  "source": "factual_v2",
+  "level": 1,
+  "questions": 1092,
+  "passages": 1092,
+  "source_md5": "cad626bbad9b860f2d43ca5a795b1570",
+  "passages_md5": "2e921e3bc9e73e3b6db0caae39c94d79",
+  "provenance_md5": "22186ddbaf4b2fe260e86d6358bc3318"
+}

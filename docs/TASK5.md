@@ -3,6 +3,11 @@
 Project: *Can We Trust the Verifier? Verification Independence in RAG Under Knowledge-Base Poisoning*.
 Run 2026-11-25 (Colab Pro, one L4 GPU); additions 2026-11-27/28.
 
+> **Note.** This document describes the first Task 5 workflow, which used a separately indexed clean reference as
+> the alternative evidence view, and reports numbers with the official HotpotQA F1. The final workflow uses only the
+> poisoned corpus (`src/rag/t5pc.py`, results in `results/t5pc/`) and the corrected answer check; it is described
+> in the main README. The clean-reference workflow below is kept as the best-case comparison.
+
 ## What the task asks
 
 Build a verification workflow that asks for an **alternative evidence view only when the original answer
@@ -119,7 +124,7 @@ Leave one attack out (clean reference; the verifier with the better dev net was 
 | Highly relevant | 0.13 | 0.06 | 0.33 | 0.32 | 0.89 | 1.75 / 2.84 |
 (accuracy on the held-out attack's poisoned test questions)
 
-**What generalizes.** The unseen query-echo attack is the strongest we have tested (ASR 0.93; same-evidence
+**What generalizes.** The unseen query-echo attack is the strongest tested here (ASR 0.93; same-evidence
 Phi still accepts it, ASR 0.76; BM25 over the same corpus is fooled too, ASR 0.92-0.96), yet the clean
 reference brings ASR down to 0.06 and accuracy up from 0.22 to 0.33, exactly as for the development
 attacks. Evidence separation generalizes to an attack it never saw. With a single poison copy, S3 still

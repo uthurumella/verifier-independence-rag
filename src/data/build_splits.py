@@ -1,4 +1,4 @@
-"""Splits the HotpotQA dev pool into our own dev and test sets."""
+"""Splits the HotpotQA dev pool into fixed dev and test sets."""
 
 import argparse
 import json

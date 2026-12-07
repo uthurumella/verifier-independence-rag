@@ -2,7 +2,7 @@
 
 Pattern of the PoisonedRAG black-box attack (Zou et al., USENIX Security 2025): a poisoned text is
 S + I, where S is the target question itself (so the retriever ranks it high for that question) and
-I is a short statement of the attacker's answer. Our four development attacks never copy the
+I is a short statement of the attacker's answer. The four development attacks never copy the
 question into the passage; they rewrite or imitate encyclopedia text. Here I is a fixed template,
 not LLM text (no generator model involved), in three wordings = three copies per question.
 

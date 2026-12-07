@@ -12,3 +12,5 @@ torch
 transformers
 # Task 5 learned trigger (logistic regression)
 scikit-learn
+# Result pack charts (src/rag/build_result_pack.py)
+matplotlib

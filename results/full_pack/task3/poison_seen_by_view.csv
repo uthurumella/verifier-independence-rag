@@ -1,0 +1,5 @@
+View,Poison in verifier evidence,Mean overlap with generator context
+Same evidence,0.7494732617638206,1.0
+"BM25, same corpus",0.6565666700110364,0.5970301996588743
+Hybrid (dense+BM25),0.7145580415370724,0.7625163038025484
+Clean reference,0.0,0.6198454901173874
