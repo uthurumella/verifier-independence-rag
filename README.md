@@ -73,7 +73,8 @@ fallback for it, a smaller held-out set with an unseen poisoning strategy, is co
 **Data.** HotpotQA (Yang et al., 2018), distractor configuration. Every question comes with its gold answer and two
 gold supporting passages, so the true evidence is known and can be kept in the corpus next to the poison. The
 dev/test split was fixed before any attack was tuned. Source data is not redistributed; `src/data/load_hotpotqa.py`
-downloads it.
+downloads it. HotpotQA is released under CC BY-SA 4.0, and the poisoned datasets in this repository are derived from
+it under the same terms.
 
 **Threat model.**
 
@@ -456,18 +457,3 @@ Close the gaps:
   rank learning methods. SIGIR 2009.
 
 Further related work for Task 5 is listed in `docs/related_work.md`.
-
-## License
-
-Code: no licence has been chosen yet, so all rights are reserved. The poisoned datasets are derived from HotpotQA
-(CC BY-SA 4.0) and are released under the same share-alike terms.
-
-## Citation
-
-If you use this code or the poisoned datasets, please cite HotpotQA (Yang et al., 2018) and this repository:
-
-```
-Thurumella, U. K. (2026). Can We Trust the Verifier? Verification Independence in RAG Under Knowledge-Base
-Poisoning. CSCI 5961 AI Capstone Project, Saint Louis University.
-https://github.com/uthurumella/verifier-independence-rag
-```
