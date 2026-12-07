@@ -369,7 +369,7 @@ same steps for one H100. Same models, revisions, fp16 and prompts throughout.
 | `configs/` | Data, index, RAG and verifier settings |
 | `data/processed/` | Dev/test question IDs, released poisoned passages, Task 4 sample |
 | `results/` | `summary.md` / `summary.json` of every run; `full_pack/` has the tables and charts for every task; `t5pc/` is the final Task 5; `scoring_v2/` is the corrected scoring and the hand check |
-| `docs/` | Notes on the first (clean-reference) Task 5 workflow, and related work |
+| `docs/` | Final presentation (`final_presentation.pdf`), notes on the first (clean-reference) Task 5 workflow, and related work |
 | `scripts/`, `README_H100.md` | Running the LLM attacks on one GPU |
 
 Not in Git: the merged corpora and search indexes, which the commands above rebuild.
